@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,24,cuoi_nam_tao,"Mục đích: eKYC duyệt hồ sơ tài xế. Dữ liệu nhạy cảm theo Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm i. Không có sàn luật: chờ Pháp chế xác nhận thời hạn",XOA,Trưởng nhóm Quản lý tài xế,"Tài xế nghỉ việc: xóa ngay sau khi hết nghĩa vụ đối soát thuế; tài xế còn hoạt động chụp lại khi hết hạn. Lệnh giữ thanh tra thuế 2020 đã hết hiệu lực 30/6/2025"
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,"Mục đích: đối chiếu danh tính khi đăng nhập. Dữ liệu sinh trắc học theo Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm đ. Không có sàn luật: chờ Pháp chế xác nhận",XOA,Trưởng nhóm Quản lý tài xế,"Tài xế nghỉ việc: xóa mẫu khuôn mặt trong 30 ngày và ghi biên bản xóa; tài xế còn hoạt động đăng ký lại khi hết hạn"
+chat_ho_tro,12,cuoi_nam_tao,"Mục đích: xử lý khiếu nại và cải thiện dịch vụ, công khai trước khi thu theo Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15 Điều 16, 17, 20. Chờ Pháp chế xác nhận thời hạn",AN_DANH,Trưởng khối Vận hành,"Che dữ liệu cá nhân bằng quet_pii.py trước khi giữ để huấn luyện. Chat năm 2022 đang bị giữ pháp lý vụ kiện tai nạn tháng 8/2022"
+chung_tu_thanh_toan,120,cuoi_nam_tao,"Nghị định 174/2016/NĐ-CP Điều 13: chứng từ dùng trực tiếp ghi sổ kế toán tối thiểu 10 năm (120 tháng)",XOA,Trưởng khối Tài chính,"Sàn luật 10 năm; không rút ngắn. Hết hạn thì hủy theo quy trình kế toán và lập biên bản hủy"
+chuyen_di,36,cuoi_nam_tao,"Nghị định 158/2024/NĐ-CP khoản 2 Điều 18 điểm c: lưu dữ liệu hợp đồng vận tải điện tử tối thiểu 3 năm (36 tháng)",AN_DANH,Trưởng khối Vận hành,"Sàn luật 36 tháng; không rút ngắn. Hết hạn thì bỏ mã hành khách, mã tài xế và tọa độ chính xác rồi giữ số liệu tổng hợp"
+diem_gps_tho,6,cuoi_nam_tao,"Mục đích: đối soát cước và khiếu nại chuyến đi; dữ liệu từ app tài xế, không phải thiết bị GSHT nên không theo sàn luật GSHT. Công khai trước khi thu theo Luật 19/2023/QH15 Điều 16, 17, 20. Chờ Pháp chế xác nhận",XOA,Trưởng khối Vận hành,"Dữ liệu vị trí nhạy cảm nên giữ ngắn nhất có thể. Không dùng thay dữ liệu GSHT trong tranh chấp"
+du_lieu_gsht,12,cuoi_nam_tao,"Thông tư 71/2024/TT-BCA: dữ liệu thiết bị giám sát hành trình lưu tối thiểu 1 năm (12 tháng). Pháp chế đối chiếu số điều trên văn bản gốc",XOA,Trưởng khối Vận hành,"Sàn luật 12 tháng; không rút ngắn. Dữ liệu năm 2022 đang bị giữ pháp lý vụ kiện tai nạn tháng 8/2022 nên không xóa"
+ghi_am_tong_dai,6,cuoi_nam_tao,"Mục đích: kiểm tra chất lượng cuộc gọi và xử lý khiếu nại, báo trước cho người gọi theo Luật 19/2023/QH15 Điều 16, 17, 20. Chờ Pháp chế xác nhận thời hạn",XOA,Trưởng khối Vận hành,"Ghi âm năm 2022 đang bị giữ pháp lý cùng vụ kiện tai nạn tháng 8/2022"
+hinh_anh_lai_xe,3,cuoi_nam_tao,"Thông tư 71/2024/TT-BCA: dữ liệu hình ảnh người lái xe từ camera giám sát lưu tối thiểu 3 tháng. Pháp chế đối chiếu số điều trên văn bản gốc",XOA,Trưởng khối Vận hành,"Sàn luật 3 tháng; không rút ngắn. Ảnh người lái là dữ liệu cá nhân nên xóa ngay khi hết hạn và không có lệnh giữ"
+log_dang_nhap,24,cuoi_nam_tao,"Nghị định 53/2022/NĐ-CP khoản 3 Điều 27: nhật ký hệ thống phục vụ điều tra lưu tối thiểu 12 tháng; nhóm chọn 24 tháng để đủ điều tra sự cố",XOA,Trưởng Pháp chế,"Thời hạn dài hơn sàn luật 12 tháng nên hợp lệ. Hết hạn thì xóa và lưu biên bản"

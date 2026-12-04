@@ -1,19 +1,77 @@
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Bộ nhận diện của nhóm Leveling. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Nguồn mẫu: Nhóm viết, Antigravity CLI gợi ý cấu trúc và nhóm chỉnh trên tập dev.",
   "nguong": 0.5,
   "nhan_dien": [
     {
       "loai": "EMAIL",
-      "mau": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"],
+      "mau": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)*\\.[A-Za-z]{2,}"],
       "diem": 0.9,
       "ngu_canh": [],
       "loai_tru": []
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
-      "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "mau": ["(?<![\\d+])(?:\\+84|0)(?:[ .]?\\d){9}(?!\\d)"],
+      "diem": 0.7,
+      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ", "hóa đơn cho"],
+      "them_khi_co_ngu_canh": 0.2,
+      "loai_tru": ["hotline", "khiếu nại", "mã giao dịch", "stk", "tài khoản"]
+    },
+    {
+      "loai": "CCCD",
+      "mau": ["(?<!\\d)\\d{12}(?!\\d)"],
+      "diem": 0.2,
+      "ngu_canh": ["cccd", "căn cước", "cmnd", "định danh"],
+      "them_khi_co_ngu_canh": 0.6,
+      "loai_tru": ["khiếu nại", "stk", "tài khoản", "mã giao dịch"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": ["(?<![0-9A-Za-z])\\d{2}[A-Z]{1,2}\\d?-\\d{3}\\.\\d{2}(?!\\d)"],
+      "diem": 0.9,
+      "ngu_canh": ["biển số", "xe"],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["(?<!\\d)\\d{9,14}(?!\\d)"],
+      "diem": 0.2,
+      "ngu_canh": ["stk", "tài khoản", "ngân hàng", "vietcombank", "techcombank", "acb", "bidv", "vpbank"],
+      "them_khi_co_ngu_canh": 0.6,
+      "loai_tru": ["khiếu nại", "mã giao dịch", "căn cước", "cccd"]
+    },
+    {
+      "loai": "THE",
+      "mau": [
+        "(?<!\\d)\\d{4}[ -]?\\d{4}[ -]?\\d{4}[ -]?\\d{4}(?!\\d)"
+      ],
+      "diem": 0.2,
+      "ngu_canh": ["thẻ", "card", "visa", "napas", "số thẻ"],
+      "them_khi_co_ngu_canh": 0.6,
+      "loai_tru": ["mã giao dịch", "giao dịch"],
+      "kiem_tra": "luhn"
+    },
+    {
+      "loai": "HO_TEN",
+      "mau": [
+        "(?<=Khách )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=Anh )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=chị )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=tài xế )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=tôi là )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=tên trên thẻ )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}",
+        "(?<=chủ tài khoản )[A-ZĐ][a-zà-ỹđ]+(?: [A-ZĐ][a-zà-ỹđ]+){1,3}"
+      ],
+      "diem": 0.7,
+      "ngu_canh": [],
+      "loai_tru": []
+    },
+    {
+      "loai": "DIA_CHI",
+      "mau": ["số \\d+(?: ngõ \\d+)?(?: [A-ZĐ][a-zà-ỹđ]+)+"],
+      "diem": 0.8,
+      "ngu_canh": [],
       "loai_tru": []
     }
   ]

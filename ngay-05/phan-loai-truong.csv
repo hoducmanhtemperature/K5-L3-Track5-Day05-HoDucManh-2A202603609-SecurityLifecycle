@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản: họ tên); xác định một người cụ thể",Trưởng khối Vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản: số điện thoại); dùng liên lạc và nối hồ sơ",Trưởng khối Vận hành
+hanh_khach,email,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản: email); dùng gửi hóa đơn",Trưởng khối Vận hành
+hanh_khach,ngay_sinh,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3 (dữ liệu cá nhân cơ bản: ngày sinh)",Trưởng khối Vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; cờ đồng ý gắn với một người xác định; đồng ý theo Luật 91/2025/QH15 Điều 9 khoản 2",Trưởng khối Vận hành
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 (vị trí cá nhân xác định qua dịch vụ định vị); Luật 91/2025/QH15 Điều 31",Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 (chuỗi điểm đón và trả suy ra nhà và nơi làm việc); chờ Pháp chế xác nhận nhóm; Luật 91/2025/QH15 Điều 31",Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,,Trưởng khối Vận hành
+thanh_toan,so_the_token,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; mã thay thế do cổng thanh toán cấp, là dữ liệu đã giả danh nên vẫn là dữ liệu cá nhân",Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; bốn số cuối ghép với họ tên và thời điểm thanh toán có thể nhận diện người",Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3 (số căn cước là dữ liệu cá nhân cơ bản); xếp Hạn chế vì dùng để mạo danh và nối hồ sơ",Trưởng nhóm Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm i (hình ảnh thẻ căn cước)",Trưởng nhóm Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 điểm đ (dữ liệu sinh trắc học); dùng đối chiếu danh tính đăng nhập",Trưởng nhóm Quản lý tài xế
+tai_xe,bien_so_xe,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; biển số gắn với chủ xe là tài xế",Trưởng nhóm Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 (thông tin tài khoản ngân hàng, tài chính); chờ Pháp chế xác nhận điểm và khoản",Trưởng khối Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP khoản 1 Điều 4 (tình trạng sức khỏe); Luật 91/2025/QH15",Trưởng nhóm Quản lý tài xế
+tai_xe,diem_danh_gia,MAT,co_ban,"Nghị định 356/2025/NĐ-CP Điều 3; đánh giá gắn với một tài xế cụ thể",Trưởng nhóm Quản lý tài xế
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"Văn bản tự do có thể chứa số căn cước, thẻ, tài khoản: Nghị định 356/2025/NĐ-CP khoản 1 Điều 4; mặc định Hạn chế cho tới khi che",Trưởng khối Vận hành
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,,Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,,Trưởng khối Vận hành
